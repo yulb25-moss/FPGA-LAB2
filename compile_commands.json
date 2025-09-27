@@ -1,0 +1,27 @@
+[
+  {
+    "directory": "D:\\Aa\\FPGA_HLS\\lab2fir\\fir_filter",
+    "arguments": [
+      "D:\\Xilinx\\2025.1\\Vitis\\vcxx\\libexec\\clang++.exe",
+      "--sysroot=D:\\Xilinx\\2025.1\\Vitis\\tps\\mingw\\10.0.0\\win64.o\\nt",
+      "-fhls",
+      "-hls-syn-headers-dir=D:\\Xilinx\\2025.1\\Vitis\\common\\technology\\autopilot",
+      "-fhlstoplevel=fir_filter",
+      "-c",
+      "D:\\Aa\\FPGA_HLS\\lab2fir\\fir_filter\\fir.cpp"
+    ],
+    "file": "D:\\Aa\\FPGA_HLS\\lab2fir\\fir_filter\\fir.cpp"
+  },
+  {
+    "directory": "D:\\Aa\\FPGA_HLS\\lab2fir\\fir_filter",
+    "arguments": [
+      "D:\\Xilinx\\2025.1\\Vitis\\vcxx\\libexec\\clang++.exe",
+      "--sysroot=D:\\Xilinx\\2025.1\\Vitis\\tps\\mingw\\10.0.0\\win64.o\\nt",
+      "-fhls-tb",
+      "-hls-sim-headers-dir=D:\\Xilinx\\2025.1\\Vitis\\include",
+      "-c",
+      "D:\\Aa\\FPGA_HLS\\lab2fir\\fir_filter\\tb_fir.cpp"
+    ],
+    "file": "D:\\Aa\\FPGA_HLS\\lab2fir\\fir_filter\\tb_fir.cpp"
+  }
+]
